@@ -1,7 +1,7 @@
 fastapi
 uvicorn[standard]
 streamlit
-sqlalchemy
+sqlalchemy==2.0.36
 pydantic
 pydantic-settings
 python-dotenv
@@ -21,3 +21,6 @@ shap
 
 pytest
 httpx
+email-validator
+passlib==1.7.4
+bcrypt==4.0.1

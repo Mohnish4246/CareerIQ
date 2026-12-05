@@ -1,0 +1,6 @@
+model,test_accuracy,test_weighted_f1,saved_path
+XGBoost,0.7708333333333334,0.7719666038400106,ml\saved_models\candidates\xgboost.joblib
+Random Forest,0.7666666666666667,0.7666341422187202,ml\saved_models\candidates\random_forest.joblib
+Logistic Regression,0.7208333333333333,0.7206778755757376,ml\saved_models\candidates\logistic_regression.joblib
+SVM,0.7083333333333334,0.7076133300720363,ml\saved_models\candidates\svm.joblib
+Decision Tree,0.6833333333333333,0.684582239070139,ml\saved_models\candidates\decision_tree.joblib

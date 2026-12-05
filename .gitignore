@@ -23,6 +23,9 @@ __pycache__/
 *.joblib
 *.h5
 
+# Keep the production career prediction model
+!ml/saved_models/xgboost_tuned.joblib
+
 # Logs
 *.log
 
