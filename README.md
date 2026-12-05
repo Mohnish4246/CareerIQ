@@ -540,26 +540,6 @@ Potential future improvements include:
 
 ---
 
-## 🎓 Academic Project Information
-
-**Project Name:** CareerIQ – Student Career Intelligence Platform
-
-**Student Name:** Gurpreet Kaur
-
-**Roll Number:** 2414505
-
-**Degree:** B.Tech
-
-**Branch:** Computer Science and Engineering
-
-**Semester:** 7th Semester
-
-**College:** Baba Banda Singh Bahadur Engineering College
-
-**Location:** Fatehgarh Sahib, Punjab, India
-
----
-
 ## 📚 References
 
 - Python: https://docs.python.org/3/
